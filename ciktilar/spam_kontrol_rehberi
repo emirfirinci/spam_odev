@@ -1,0 +1,14 @@
+# 30 Saniyede E-posta Spam ve Oltalama (Phishing) Kontrol Rehberi
+
+Şüpheli bir e-posta aldığınızda bağlantılara tıklamadan ve ekleri indirmeden önce aşağıdaki listeyi kontrol edin:
+
+- [ ] **Gönderen Adresi Gerçek mi?** Görünen isme değil, `@` işaretinden sonraki asıl alan adına bakın (`destek@banka-guvenlik-123.xyz` gibi garip uzantılar ve harf oyunları sahte işaretidir).
+- [ ] **Panik veya Aciliyet Dili Var mı?** *"24 saat içinde kapanacak"*, *"hemen tıklayın"*, *"ödül kazandınız"* gibi ifadeler var mı?
+- [ ] **Hitap Genel mi?** Adınız yerine *"Sayın Müşterimiz"* veya *"Değerli Kullanıcı"* gibi genel ifadeler mi kullanılmış?
+- [ ] **Yazım ve Dil Hataları Var mı?** Bozuk Türkçe, devrik cümleler veya çeviri kokan ifadeler dikkat çekiyor mu?
+- [ ] **Bağlantı Önizlemesi Şüpheli mi?** Fareyi linkin üzerine getirdiğinizde (tıklamadan) görünen gerçek adres, metinde yazan adresten farklı mı?
+- [ ] **Beklenmedik Dosya Eki Var mı?** Tanımadığınız veya beklemediğiniz `.zip`, `.exe`, `.rar` gibi ekler bulunuyor mu?
+- [ ] **Hassas Bilgi İsteniyor mu?** E-posta üzerinden şifre, kart bilgisi, onay kodu veya kişisel veri talep ediliyor mu?
+- [ ] **Resmi Kanaldan Doğruladınız mı?** Şüpheli bir banka/kargo bildirimi ise linke tıklamak yerine kurumun resmi uygulamasından veya web sitesinden kendiniz giriş yapıp kontrol edin.
+
+> **Altın Kural:** Şüphe duyduğunuz hiçbir e-postaya yanıt vermeyin, linklere tıklamayın ve doğrudan **"Spam olarak bildir"** seçeneğini kullanın.
